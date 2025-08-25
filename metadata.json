@@ -1,0 +1,5 @@
+{
+  "name": "VE03 Video Generator",
+  "description": "Generate stunning product advertisement videos from text prompts and reference images using Google's latest VEO model. Customize aspect ratio and create high-quality, realistic video content in seconds.",
+  "requestFramePermissions": []
+}
